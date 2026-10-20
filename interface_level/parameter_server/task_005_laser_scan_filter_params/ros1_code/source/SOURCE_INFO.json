@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-perception",
+      "repo": "laser_filters",
+      "branch": "rolling",
+      "filepath": "src/generic_laser_filter_node.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "generic_laser_filter_node.cpp",
+      "source_path": "./interface_level/parameter_server/task_005_laser_scan_filter_params/ros1_code/source/generic_laser_filter_node.cpp",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

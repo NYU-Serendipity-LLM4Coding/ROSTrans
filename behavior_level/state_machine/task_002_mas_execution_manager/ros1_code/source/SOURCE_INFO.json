@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "b-it-bots",
+      "repo": "mas_execution_manager",
+      "branch": "master",
+      "filepath": "ros/src/mas_execution_manager/scenario_state_base.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "scenario_state_base.py",
+      "source_path": "./behavior_level/state_machine/task_002_mas_execution_manager/ros1_code/source/scenario_state_base.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

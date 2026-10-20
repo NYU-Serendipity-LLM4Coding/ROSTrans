@@ -1,0 +1,10 @@
+{
+  "source_repos": [
+    {
+      "type": "gist",
+      "url": "https://gist.github.com/histvan95/261482184e36bb238d9c45a361586316"
+    }
+  ],
+  "resolution_method": "user-confirmed: metadata link IS a genuine gist used as the real source (not a mistake). Gists are git-clonable (gist.github.com/<user>/<id>.git). Cloned and diff-verified against ros1_code -- content matches outside the TODO block.",
+  "direct_extract_candidate": false
+}

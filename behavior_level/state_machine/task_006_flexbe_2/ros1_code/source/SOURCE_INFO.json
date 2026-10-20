@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "FlexBE",
+      "repo": "generic_flexbe_states",
+      "branch": "ros2-devel",
+      "filepath": "flexbe_manipulation_states/flexbe_manipulation_states/get_joint_values_state.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "get_joint_values_state.py",
+      "source_path": "./behavior_level/state_machine/task_006_flexbe_2/ros1_code/source/get_joint_values_state.py",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

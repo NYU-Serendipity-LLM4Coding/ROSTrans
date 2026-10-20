@@ -1,0 +1,12 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros",
+      "repo": "urdf_tutorial",
+      "branch": "ros2",
+      "filepath": "launch/display.launch.py"
+    }
+  ],
+  "resolution_method": "user-confirmed/added link, filename search across repo tree",
+  "direct_extract_candidate": false
+}

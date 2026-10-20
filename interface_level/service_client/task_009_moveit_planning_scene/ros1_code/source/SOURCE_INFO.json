@@ -1,0 +1,7 @@
+{
+  "source_repos": [],
+  "tutorial_reference_url": "https://moveit.picknik.ai/main/doc/examples/planning_scene_ros_api/planning_scene_ros_api_tutorial.html",
+  "resolution_method": "not a git repo -- fetched the tutorial page content and saved as REFERENCE_NOTES.md (informal reference, not a diffable ground-truth file).",
+  "direct_extract_candidate": false,
+  "reference_type": "tutorial_page"
+}

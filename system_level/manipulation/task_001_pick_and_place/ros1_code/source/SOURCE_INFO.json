@@ -1,0 +1,26 @@
+{
+  "source_repos": [
+    {
+      "owner": "elena-ecn",
+      "repo": "pick-and-place",
+      "branch": "main",
+      "filepath": "pick_and_place/scripts"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "pick_and_place_state_machine.py",
+      "source_path": "./system_level/manipulation/task_001_pick_and_place/ros1_code/source/scripts/pick_and_place_state_machine.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    },
+    {
+      "file": "object_detector.py",
+      "source_path": "./system_level/manipulation/task_001_pick_and_place/ros1_code/source/scripts/object_detector.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

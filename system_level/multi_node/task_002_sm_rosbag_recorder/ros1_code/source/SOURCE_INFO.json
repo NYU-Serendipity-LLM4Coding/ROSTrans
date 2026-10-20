@@ -1,0 +1,18 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros",
+      "repo": "ros_comm",
+      "branch": "noetic-devel",
+      "filepath": "tools/rosbag/src/recorder.cpp"
+    },
+    {
+      "owner": "ros",
+      "repo": "ros_comm",
+      "branch": "noetic-devel",
+      "filepath": "clients/rospy/test_nodes/talker.py"
+    }
+  ],
+  "resolution_method": "filename search across repo tree (root-only metadata link, exact file located by matching ros1_code basenames)",
+  "direct_extract_candidate": false
+}

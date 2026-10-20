@@ -1,0 +1,13 @@
+{
+  "source_repos": [
+    {
+      "owner": "Interbotix",
+      "repo": "interbotix_ros_manipulators",
+      "branch": "main",
+      "filepath": "interbotix_ros_xsarms/interbotix_xsarm_perception/scripts/pick_place.py"
+    }
+  ],
+  "matched_files": [],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

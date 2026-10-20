@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-drivers",
+      "repo": "rosserial",
+      "branch": "noetic-devel",
+      "filepath": "rosserial_python/src/rosserial_python"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "SerialClient.py",
+      "source_path": "./system_level/multi_node/task_001_rosserial_python_integration/ros1_code/source/rosserial_python/SerialClient.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

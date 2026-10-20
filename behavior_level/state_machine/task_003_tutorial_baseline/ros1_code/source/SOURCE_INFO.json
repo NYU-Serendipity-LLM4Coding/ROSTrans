@@ -1,0 +1,7 @@
+{
+  "source_repos": [],
+  "tutorial_reference_url": "https://neurorobotics.net/Documentation/legacy/nrp/modules/ExDBackend/hbp_nrp_backend/tutorials/state_machines.html",
+  "resolution_method": "not a git repo -- fetched the tutorial page content and saved as REFERENCE_NOTES.md (informal reference, not a diffable ground-truth file).",
+  "direct_extract_candidate": false,
+  "reference_type": "tutorial_page"
+}

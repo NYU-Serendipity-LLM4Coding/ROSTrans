@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-controls",
+      "repo": "ros_control",
+      "branch": "noetic-devel",
+      "filepath": "controller_manager/src/controller_manager/controller_manager_interface.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "controller_manager_interface.py",
+      "source_path": "./interface_level/service_client/task_010_controller_manager/ros1_code/source/controller_manager_interface.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

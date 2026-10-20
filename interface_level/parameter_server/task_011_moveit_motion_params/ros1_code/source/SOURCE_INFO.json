@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "moveit",
+      "repo": "moveit_tutorials",
+      "branch": "master",
+      "filepath": "doc/moveit_cpp/src/moveit_cpp_tutorial.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "moveit_cpp_tutorial.cpp",
+      "source_path": "./interface_level/parameter_server/task_011_moveit_motion_params/ros1_code/source/moveit_cpp_tutorial.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

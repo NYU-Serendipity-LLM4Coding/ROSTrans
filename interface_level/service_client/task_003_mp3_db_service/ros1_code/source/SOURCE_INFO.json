@@ -1,0 +1,13 @@
+{
+  "source_repos": [
+    {
+      "owner": "fairlight1337",
+      "repo": "ros_service_examples",
+      "branch": "master",
+      "filepath": "nodes/mp3_controller_python.py"
+    }
+  ],
+  "matched_files": [],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "FlexBE",
+      "repo": "generic_flexbe_states",
+      "branch": "ros2-devel",
+      "filepath": "flexbe_navigation_states/flexbe_navigation_states/move_base_state.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "move_base_state.py",
+      "source_path": "./behavior_level/state_machine/task_005_flexbe_behavior_engine/ros1_code/source/move_base_state.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "apresland",
+      "repo": "autonomous-mobile-robots",
+      "branch": "main",
+      "filepath": "P2_Perception/src/ball_chaser/src/process_image.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "process_image.cpp",
+      "source_path": "./behavior_level/perception_control/task_001_color_blob_tracking/ros1_code/source/process_image.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

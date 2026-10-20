@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-simulation",
+      "repo": "gazebo_ros_pkgs",
+      "branch": "noetic-devel",
+      "filepath": "gazebo_plugins/src/gazebo_ros_camera_utils.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "gazebo_ros_camera_utils.cpp",
+      "source_path": "./interface_level/parameter_server/task_008_gazebo_sim_param/ros1_code/source/gazebo_ros_camera_utils.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

@@ -1,0 +1,12 @@
+{
+  "source_repos": [
+    {
+      "owner": "ROBOTIS-GIT",
+      "repo": "turtlebot3",
+      "branch": "main",
+      "filepath": "turtlebot3_node/src/turtlebot3.cpp"
+    }
+  ],
+  "resolution_method": "filename search across repo tree (root-only metadata link, exact file located by matching ros1_code basenames)",
+  "direct_extract_candidate": false
+}

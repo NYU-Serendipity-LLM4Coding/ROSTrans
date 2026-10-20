@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "robosoft-ai",
+      "repo": "SMACC",
+      "branch": "noetic-devel",
+      "filepath": "smacc_client_library/move_base_z_client/move_base_z_client_plugin/src/components/odom_tracker/odom_tracker.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "odom_tracker.cpp",
+      "source_path": "./behavior_level/state_machine/task_009_sm_dance_bot_strikes_back/ros1_code/source/odom_tracker.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

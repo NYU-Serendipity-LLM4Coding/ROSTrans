@@ -1,0 +1,32 @@
+{
+  "source_repos": [
+    {
+      "owner": "inorbit-ai",
+      "repo": "ros_amr_interop",
+      "branch": "humble-devel",
+      "filepath": "vda5050_connector/vda5050_connector_py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "state_handler.hpp",
+      "source_path": "./system_level/multi_node/task_011_amr_interop/ros1_code/source/include/vda5050_connector/state_handler.hpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    },
+    {
+      "file": "mqtt_bridge.py",
+      "source_path": "./system_level/multi_node/task_011_amr_interop/ros1_code/source/vda5050_connector_py/mqtt_bridge.py",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    },
+    {
+      "file": "mqtt_bridge.py",
+      "source_path": "./system_level/multi_node/task_011_amr_interop/ros1_code/source/scripts/mqtt_bridge.py",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

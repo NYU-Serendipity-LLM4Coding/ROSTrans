@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-planning",
+      "repo": "navigation",
+      "branch": "noetic-devel",
+      "filepath": "clear_costmap_recovery/test/clear_tester.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "clear_tester.cpp",
+      "source_path": "./interface_level/service_client/task_008_clear_costmaps/ros1_code/source/clear_tester.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

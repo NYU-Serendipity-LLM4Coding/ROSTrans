@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "moveit",
+      "repo": "moveit",
+      "branch": "master",
+      "filepath": "moveit_ros/move_group/src/default_capabilities/move_action_capability.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "move_action_capability.cpp",
+      "source_path": "./interface_level/action_server/task_009_moveit_motion_planning_action/ros1_code/source/move_action_capability.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

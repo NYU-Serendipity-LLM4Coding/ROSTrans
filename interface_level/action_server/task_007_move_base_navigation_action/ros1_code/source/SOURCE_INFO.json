@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-planning",
+      "repo": "navigation",
+      "branch": "noetic-devel",
+      "filepath": "move_base/src/move_base.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "move_base.cpp",
+      "source_path": "./interface_level/action_server/task_007_move_base_navigation_action/ros1_code/source/move_base.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

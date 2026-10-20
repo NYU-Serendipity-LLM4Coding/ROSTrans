@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-perception",
+      "repo": "slam_gmapping",
+      "branch": "melodic-devel",
+      "filepath": "gmapping/src/slam_gmapping.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "slam_gmapping.cpp",
+      "source_path": "./interface_level/parameter_server/task_013_slam_mapping_params/ros1_code/source/slam_gmapping.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

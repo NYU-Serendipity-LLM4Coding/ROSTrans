@@ -1,0 +1,12 @@
+{
+  "source_repos": [
+    {
+      "owner": "PR2",
+      "repo": "pr2_doors",
+      "branch": "master",
+      "filepath": "test/door_demo_test_exec_test.py"
+    }
+  ],
+  "resolution_method": "user-confirmed/added link, filename search across repo tree",
+  "direct_extract_candidate": false
+}

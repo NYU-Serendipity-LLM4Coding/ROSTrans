@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "slamcore",
+      "repo": "slamcore-ros1-examples",
+      "branch": "master",
+      "filepath": "src/slamcore_ros1_examples/src/kobuki_joystick.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "kobuki_joystick.cpp",
+      "source_path": "./behavior_level/perception_control/task_003_multi_node_perception_control/ros1_code/source/kobuki_joystick.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

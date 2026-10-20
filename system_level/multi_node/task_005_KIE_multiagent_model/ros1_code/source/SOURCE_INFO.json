@@ -1,0 +1,26 @@
+{
+  "source_repos": [
+    {
+      "owner": "fkie",
+      "repo": "fkie-multi-agent-suite",
+      "branch": "master",
+      "filepath": "fkie_mas_discovery/src/fkie_mas_discovery"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "interface_finder.py",
+      "source_path": "./system_level/multi_node/task_005_KIE_multiagent_model/ros1_code/source/fkie_mas_discovery/interface_finder.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    },
+    {
+      "file": "master_discovery.py",
+      "source_path": "./system_level/multi_node/task_005_KIE_multiagent_model/ros1_code/source/fkie_mas_discovery/master_discovery.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

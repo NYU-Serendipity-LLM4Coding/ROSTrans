@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros",
+      "repo": "nodelet_core",
+      "branch": "noetic-devel",
+      "filepath": "test_nodelet/src/plus.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "plus.cpp",
+      "source_path": "./interface_level/publisher_subscriber/task_009_nodelet_pubsub/ros1_code/source/plus.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

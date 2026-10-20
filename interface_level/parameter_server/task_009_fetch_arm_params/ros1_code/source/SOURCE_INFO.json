@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ZebraDevs",
+      "repo": "fetch_ros",
+      "branch": "ros1",
+      "filepath": "fetch_ikfast_plugin/src/fetch_arm_ikfast_moveit_plugin.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "fetch_arm_ikfast_moveit_plugin.cpp",
+      "source_path": "./interface_level/parameter_server/task_009_fetch_arm_params/ros1_code/source/fetch_arm_ikfast_moveit_plugin.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

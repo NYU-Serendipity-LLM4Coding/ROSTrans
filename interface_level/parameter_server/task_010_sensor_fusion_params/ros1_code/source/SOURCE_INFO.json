@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "cra-ros-pkg",
+      "repo": "robot_localization",
+      "branch": "rolling-devel",
+      "filepath": "src/ros_filter.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "ros_filter.cpp",
+      "source_path": "./interface_level/parameter_server/task_010_sensor_fusion_params/ros1_code/source/ros_filter.cpp",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

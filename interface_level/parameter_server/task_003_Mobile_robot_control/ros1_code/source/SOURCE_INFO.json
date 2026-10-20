@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-controls",
+      "repo": "ros_controllers",
+      "branch": "noetic-devel",
+      "filepath": "diff_drive_controller/src/diff_drive_controller.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "diff_drive_controller.cpp",
+      "source_path": "./interface_level/parameter_server/task_003_Mobile_robot_control/ros1_code/source/diff_drive_controller.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "tu-darmstadt-ros-pkg",
+      "repo": "hector_slam",
+      "branch": "noetic-devel",
+      "filepath": "hector_mapping/src/HectorMappingRos.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "HectorMappingRos.cpp",
+      "source_path": "./behavior_level/sensor_process/task_007_hector_slam/ros1_code/source/HectorMappingRos.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

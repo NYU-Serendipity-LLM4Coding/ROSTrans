@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "cedricpradalier",
+      "repo": "ros_task_manager",
+      "branch": "master",
+      "filepath": "src/task_manager_lib/src/task_manager_lib/TaskSmach.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "TaskSmach.py",
+      "source_path": "./behavior_level/state_machine/task_004_ros_task_manage/ros1_code/source/TaskSmach.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

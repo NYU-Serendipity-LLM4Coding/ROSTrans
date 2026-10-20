@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "hello-robot",
+      "repo": "stretch_ros",
+      "branch": "noetic",
+      "filepath": "stretch_deep_perception/nodes/detection_2d_to_3d.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "detection_2d_to_3d.py",
+      "source_path": "./behavior_level/perception_control/task_009_stretch_pipeline/ros1_code/source/detection_2d_to_3d.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

@@ -1,0 +1,9 @@
+{
+  "source_repos": [],
+  "tutorial_reference_url": [
+    "https://wiki.ros.org/image_transport/Tutorials"
+  ],
+  "resolution_method": "not a git repo -- tried to fetch the tutorial page content, but wiki.ros.org/docs.ros.org are currently blocked by anti-bot protection (Anubis) and archive.org is unreachable from this environment. No reference text could be retrieved. Task will be translated from ros1_code TODO comments + existing oracle test alone, same as a no-source task.",
+  "direct_extract_candidate": false,
+  "reference_type": "tutorial_page_unreachable"
+}

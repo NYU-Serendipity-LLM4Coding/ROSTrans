@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "pal-robotics",
+      "repo": "tiago_tutorials",
+      "branch": "noetic-devel",
+      "filepath": "tiago_pick_demo/scripts/pick_and_place_server.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "pick_and_place_server.py",
+      "source_path": "./behavior_level/perception_control/task_006_3d_sensor_moveit_arm_control/ros1_code/source/pick_and_place_server.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

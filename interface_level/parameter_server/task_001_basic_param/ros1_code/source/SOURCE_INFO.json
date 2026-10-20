@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros",
+      "repo": "ros_comm",
+      "branch": "noetic-devel",
+      "filepath": "clients/roscpp/src/libros/param.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "param.cpp",
+      "source_path": "./interface_level/parameter_server/task_001_basic_param/ros1_code/source/param.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

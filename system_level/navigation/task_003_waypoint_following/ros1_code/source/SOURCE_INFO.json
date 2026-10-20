@@ -1,0 +1,12 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros",
+      "repo": "actionlib",
+      "branch": "noetic-devel"
+    }
+  ],
+  "resolution_method": "user-confirmed: this repo is used as conceptual/approach inspiration, not a literal same-file source (no matching filename exists in the repo). Only the repo README was fetched as loose reference context -- not a diffable ground-truth file.",
+  "direct_extract_candidate": false,
+  "reference_type": "inspiration_only"
+}

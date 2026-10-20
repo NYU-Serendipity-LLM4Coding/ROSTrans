@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "christopherdoer",
+      "repo": "reve",
+      "branch": "master",
+      "filepath": "radar_ego_velocity_estimator/src/radar_ego_velocity_estimator_ros.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "radar_ego_velocity_estimator_ros.cpp",
+      "source_path": "./behavior_level/sensor_process/task_010_radar_velocity_estimation/ros1_code/source/radar_ego_velocity_estimator_ros.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

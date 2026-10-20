@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-planning",
+      "repo": "navigation",
+      "branch": "noetic-devel",
+      "filepath": "amcl/src/amcl_node.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "amcl_node.cpp",
+      "source_path": "./interface_level/service_client/task_007_navigation_make_plan/ros1_code/source/amcl_node.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

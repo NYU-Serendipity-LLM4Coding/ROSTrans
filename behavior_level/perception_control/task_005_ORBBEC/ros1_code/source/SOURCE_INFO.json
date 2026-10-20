@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "orbbec",
+      "repo": "OrbbecSDK_ROS1",
+      "branch": "v2-main",
+      "filepath": "src/ob_camera_node.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "ob_camera_node.cpp",
+      "source_path": "./behavior_level/perception_control/task_005_ORBBEC/ros1_code/source/ob_camera_node.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

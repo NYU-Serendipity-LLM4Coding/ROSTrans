@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-perception",
+      "repo": "image_pipeline",
+      "branch": "rolling",
+      "filepath": "depth_image_proc/src/point_cloud_xyzrgb.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "point_cloud_xyzrgb.cpp",
+      "source_path": "./behavior_level/sensor_process/task_003_rgbd_pointcloud_generation/ros1_code/source/point_cloud_xyzrgb.cpp",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

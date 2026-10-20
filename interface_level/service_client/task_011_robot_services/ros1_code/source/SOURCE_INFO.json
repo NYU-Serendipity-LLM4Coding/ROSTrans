@@ -1,0 +1,12 @@
+{
+  "source_repos": [
+    {
+      "owner": "fetchrobotics",
+      "repo": "fetch_ros",
+      "branch": "ros1",
+      "filepath": "fetch_calibration/scripts/camera_reconfigure.py"
+    }
+  ],
+  "resolution_method": "user-confirmed/added link, filename search across repo tree",
+  "direct_extract_candidate": false
+}

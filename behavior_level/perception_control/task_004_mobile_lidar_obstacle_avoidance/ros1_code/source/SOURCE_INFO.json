@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "Rad-hi",
+      "repo": "Obstacle-Avoidance-ROS",
+      "branch": "main",
+      "filepath": "scripts/old_approach/laser_obstacle_avoid_360_node.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "laser_obstacle_avoid_360_node.py",
+      "source_path": "./behavior_level/perception_control/task_004_mobile_lidar_obstacle_avoidance/ros1_code/source/laser_obstacle_avoid_360_node.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

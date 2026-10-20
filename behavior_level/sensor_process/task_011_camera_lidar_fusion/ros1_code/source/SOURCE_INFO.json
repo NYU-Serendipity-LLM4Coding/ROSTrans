@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "autowarefoundation",
+      "repo": "autoware_ai_perception",
+      "branch": "master",
+      "filepath": "imm_ukf_pda_track/nodes/imm_ukf_pda/imm_ukf_pda.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "imm_ukf_pda.cpp",
+      "source_path": "./behavior_level/sensor_process/task_011_camera_lidar_fusion/ros1_code/source/imm_ukf_pda.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

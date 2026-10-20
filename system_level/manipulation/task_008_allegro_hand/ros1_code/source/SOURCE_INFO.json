@@ -1,0 +1,26 @@
+{
+  "source_repos": [
+    {
+      "owner": "Wonikrobotics-git",
+      "repo": "allegro_hand_ros_v5",
+      "branch": "master-4finger",
+      "filepath": "src/allegro_hand_controllers"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "allegro_node.cpp",
+      "source_path": "./system_level/manipulation/task_008_allegro_hand/ros1_code/source/allegro_hand_controllers/src/allegro_node.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    },
+    {
+      "file": "AllegroHandDrv.cpp",
+      "source_path": "./system_level/manipulation/task_008_allegro_hand/ros1_code/source/allegro_hand_driver/src/AllegroHandDrv.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

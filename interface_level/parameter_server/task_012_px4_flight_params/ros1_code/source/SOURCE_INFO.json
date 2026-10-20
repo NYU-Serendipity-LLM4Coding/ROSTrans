@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "PX4",
+      "repo": "px4_ros_com",
+      "branch": "main",
+      "filepath": "src/examples/offboard_py/offboard_control.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "offboard_control.py",
+      "source_path": "./interface_level/parameter_server/task_012_px4_flight_params/ros1_code/source/offboard_control.py",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

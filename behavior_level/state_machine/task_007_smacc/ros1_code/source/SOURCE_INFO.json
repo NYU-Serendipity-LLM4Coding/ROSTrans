@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "robosoft-ai",
+      "repo": "SMACC",
+      "branch": "noetic-devel",
+      "filepath": "smacc/src/smacc/smacc_client_async_behavior.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "smacc_client_async_behavior.cpp",
+      "source_path": "./behavior_level/state_machine/task_007_smacc/ros1_code/source/smacc_client_async_behavior.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

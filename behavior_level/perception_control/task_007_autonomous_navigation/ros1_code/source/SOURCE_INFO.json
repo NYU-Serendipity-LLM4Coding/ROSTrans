@@ -1,0 +1,13 @@
+{
+  "source_repos": [
+    {
+      "owner": "ROBOTIS-GIT",
+      "repo": "turtlebot3",
+      "branch": "main",
+      "filepath": "turtlebot3_example/turtlebot3_example/turtlebot3_patrol/turtlebot3_patrol_server.py"
+    }
+  ],
+  "matched_files": [],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

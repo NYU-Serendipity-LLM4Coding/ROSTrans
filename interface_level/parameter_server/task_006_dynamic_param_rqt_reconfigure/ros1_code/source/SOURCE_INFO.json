@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-visualization",
+      "repo": "rqt_reconfigure",
+      "branch": "rolling",
+      "filepath": "src/rqt_reconfigure/param_api.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "param_api.py",
+      "source_path": "./interface_level/parameter_server/task_006_dynamic_param_rqt_reconfigure/ros1_code/source/param_api.py",
+      "looks_like_ros2_already": true,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": true,
+  "note": "direct_extract_candidate=True means the cloned source file already looks like ROS2 (rclpy/rclcpp present) -- likely the linked branch IS the answer key, not raw ROS1. Verify before using as groundtruth."
+}

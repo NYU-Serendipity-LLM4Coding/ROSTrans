@@ -1,0 +1,32 @@
+{
+  "source_repos": [
+    {
+      "owner": "lFatality",
+      "repo": "ros_moveit_gazebo_ws",
+      "branch": "master",
+      "filepath": "src/arm_moveit_config"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "arm_urdf.urdf",
+      "source_path": "./system_level/manipulation/task_009_urdf/ros1_code/source/arm_description/urdf/arm_urdf.urdf",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    },
+    {
+      "file": "manipulator.srdf",
+      "source_path": "./system_level/manipulation/task_009_urdf/ros1_code/source/arm_moveit_config/config/manipulator.srdf",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    },
+    {
+      "file": "joint_limits.yaml",
+      "source_path": "./system_level/manipulation/task_009_urdf/ros1_code/source/arm_moveit_config/config/joint_limits.yaml",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": false
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

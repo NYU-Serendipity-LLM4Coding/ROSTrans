@@ -1,0 +1,26 @@
+{
+  "source_repos": [
+    {
+      "owner": "pietrolechthaler",
+      "repo": "UR5-Pick-and-Place-Simulation",
+      "branch": "main",
+      "filepath": "catkin_ws/src/motion_planning/scripts"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "motion_planning.py",
+      "source_path": "./system_level/manipulation/task_002_ur5_pick_and_place/ros1_code/source/scripts/motion_planning.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    },
+    {
+      "file": "controller.py",
+      "source_path": "./system_level/manipulation/task_002_ur5_pick_and_place/ros1_code/source/scripts/controller.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

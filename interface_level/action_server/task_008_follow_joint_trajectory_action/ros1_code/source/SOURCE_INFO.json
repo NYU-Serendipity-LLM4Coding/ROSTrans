@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-planning",
+      "repo": "navigation",
+      "branch": "noetic-devel",
+      "filepath": "base_local_planner/src/trajectory_planner_ros.cpp"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "trajectory_planner_ros.cpp",
+      "source_path": "./interface_level/action_server/task_008_follow_joint_trajectory_action/ros1_code/source/trajectory_planner_ros.cpp",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

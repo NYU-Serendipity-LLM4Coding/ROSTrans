@@ -1,0 +1,20 @@
+{
+  "source_repos": [
+    {
+      "owner": "ros-simulation",
+      "repo": "gazebo_ros_pkgs",
+      "branch": "noetic-devel",
+      "filepath": "gazebo_ros/src/gazebo_ros/gazebo_interface.py"
+    }
+  ],
+  "matched_files": [
+    {
+      "file": "gazebo_interface.py",
+      "source_path": "./interface_level/service_client/task_005_gazebo/ros1_code/source/gazebo_interface.py",
+      "looks_like_ros2_already": false,
+      "looks_like_ros1": true
+    }
+  ],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}

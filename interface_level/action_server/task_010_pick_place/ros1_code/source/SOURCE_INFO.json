@@ -1,0 +1,13 @@
+{
+  "source_repos": [
+    {
+      "owner": "moveit",
+      "repo": "moveit_tutorials",
+      "branch": "master",
+      "filepath": "doc/pick_place/src/pick_place_tutorial.cpp"
+    }
+  ],
+  "matched_files": [],
+  "direct_extract_candidate": false,
+  "note": "Cloned source is ROS1-flavored context; use as reference for LLM-assisted translation, not a direct answer."
+}
